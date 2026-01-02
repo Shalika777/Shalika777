@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Shalika👋
 
-<!--
-**Shalika777/Shalika777** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Undergraduate at the University of Bedfordshire (UK)  
+💻 Higher Diploma in IT – SLIIT City Uni 
+🚀 Aspiring Software Engineer | IT Internship Candidate  
 
-Here are some ideas to get you started:
+## 🔧 Technical Skills
+- HTML
+- CSS
+- JavaScript (Basic)
+- Java (OOP)
+- MySQL
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projects
+- Daiya Eats – Responsive Food Website  
+- Customer Management System – Java + MySQL  
+- Academic & personal mini projects  
+
+## 🎯 Currently
+- Improving web development skills  
+- Building projects for IT internship  
+
+📫 Connect with me on LinkedIn: [www.linkedin.com/in/shalika-harshamali-a85b1631b]
