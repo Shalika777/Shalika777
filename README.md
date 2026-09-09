@@ -1,24 +1,22 @@
-# Hi, I'm Shalika👋
+Hi, I'm Shalika 
 
-🎓 Computer Science Undergraduate at the University of Bedfordshire (UK)  
-💻 Higher Diploma in IT – SLIIT City Uni 
-🚀 Aspiring Software Engineer | IT Internship Candidate  
+Computer Science Graduate
+Interested in Software Development, AI/ML & R&D
+Continuously learning and building practical projects
 
-## 🔧 Technical Skills
-- HTML
-- CSS
-- JavaScript (Basic)
-- Java (OOP)
-- MySQL
-- Git & GitHub
+Technical Skills
 
-## 📂 Projects
-- Daiya Eats – Responsive Food Website  
-- Customer Management System – Java + MySQL  
-- Academic & personal mini projects  
+Languages: Python, Java, JavaScript, C, C++, PHP
+Web: HTML, CSS, React.js, Django, Node.js
+Databases: MySQL, MongoDB
+Tools: Git, GitHub, Figma, Canva
 
-## 🎯 Currently
-- Improving web development skills  
-- Building projects for IT internship  
+Featured Projects
 
-📫 Connect with me on LinkedIn: [www.linkedin.com/in/shalika-harshamali-a85b1631b]
+ProResearcher – Student Research Idea Discovery & Collaboration Platform
+Daiya Eats – Online Food Ordering System
+Heart Catcher – Web-Based Game
+
+Currently
+
+Exploring opportunities in the IT industry, particularly software development, AI/ML, R&D, and other technology-focused roles.
